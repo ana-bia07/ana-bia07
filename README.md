@@ -3,10 +3,10 @@
   <h3>Dev Back-End / Cloud Practitioner / Java / Spring Boot / SQL / NoSQL / </h3>
 </div>
 <h2>Sobre mim</h2>
-  <p>🚀 Estudante Fatec DSM 5° semestre<br>
+  <p>🚀 Estudante Fatec DSM 6° semestre<br>
   ☁️ Certificado AWS Cloud Practitioner  <br>
   📦 Experiência com microsserviços, containers e cloud <br> 
-  📱 Atualmente estudando desenvolvimento mobile com Java e Kotlin  
+  📱 Atualmente desenvolvendo o Dalia e sistemas de gestão para a Lipson 
   
   Sou apaixonado por arquitetura de software e orientação a objetos. <br> 
   Busco me especializar cada vez mais no ecossistema Java e desenvolvimento backend.
